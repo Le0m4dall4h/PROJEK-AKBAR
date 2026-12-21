@@ -20,4 +20,11 @@ export const akun = [
         password: "fatir123",
         role: "user"
     },
+    {
+        id: 4,
+        nama: "Ahmad",
+        email: "ahmadsyarif321@gmail.com",
+        password: "ahmad123",
+        role: "user"
+    },
 ];
