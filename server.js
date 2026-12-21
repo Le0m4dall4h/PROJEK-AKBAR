@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+// server.js
+=======
 import express from "express";
 import akunRoutes from "./routes/akunRoutes.js";
 
@@ -15,3 +18,4 @@ app.use("/akun", akunRoutes);
 app.listen(PORT, () => {
   console.log(`Server berjalan di http://localhost:${PORT}`);
 });
+>>>>>>> origin/main
