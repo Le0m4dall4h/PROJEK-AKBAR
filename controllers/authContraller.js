@@ -1,4 +1,4 @@
-// authController.js
+
 import { akun } from "../data/akun.js";
 import { cekPassword } from "../helpers/password.js";
 
