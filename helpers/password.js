@@ -3,7 +3,7 @@ import bcrypt from "bcrypt"
 
 // ngubah PW menjadi hash 
 export const hashPassword = (password) => {
-    return bcrypt.hashPassword(password,10)
+    return bcrypt.hashSync(password,10)
 }
 
 //meriksa PW dengan hash
